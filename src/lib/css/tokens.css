@@ -1,0 +1,33 @@
+/* Beeyond Design-Tokens. Farben aus der Abschlusspräsentation gesampelt. */
+
+@font-face {
+	font-family: 'Montserrat';
+	src: url('../assets/fonts/Montserrat.ttf') format('truetype-variations');
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+:root {
+	/* Marke */
+	--gelb: #fed717;
+	--gelb-leucht: #fff200;
+	--schwarz: #0b0b0b;
+	--nacht: #131208;
+	--creme: #faf6ec;
+	--creme-tief: #f3ecd9;
+	--papier: #fefffe;
+	--tinte: #1a1a14;
+	--grau: #6b6a60;
+	--linie: rgba(11, 11, 11, 0.14);
+	--linie-hell: rgba(254, 255, 254, 0.18);
+
+	/* Typografie */
+	--font: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+
+	/* Layout */
+	--inhalt: 72rem;
+	--rand: clamp(1.25rem, 4vw, 2.5rem);
+	--radius: 1rem;
+	--schatten: 0 24px 60px -24px rgba(11, 11, 11, 0.35);
+}
