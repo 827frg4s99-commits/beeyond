@@ -1,0 +1,1 @@
+function e(e,t={}){let{once:n=!0,margin:r=`0px 0px -12% 0px`}=t;e.classList.add(`reveal`);let i=new IntersectionObserver(t=>{for(let r of t)r.isIntersecting?(e.classList.add(`ist-sichtbar`),n&&i.unobserve(e)):n||e.classList.remove(`ist-sichtbar`)},{rootMargin:r});return i.observe(e),{destroy(){i.disconnect()}}}export{e as t};
